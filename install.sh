@@ -49,6 +49,15 @@ else
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 fi
 
+# Install the powerlevel10k theme. .zshrc sets ZSH_CUSTOM to this repo, so
+# oh-my-zsh looks for it in themes/ here. The clone is ignored by git.
+p10k_dir="$HOME/.dotfiles/themes/powerlevel10k"
+if [ -d "$p10k_dir" ]; then
+  echo "powerlevel10k is already installed at $p10k_dir."
+else
+  git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$p10k_dir"
+fi
+
 # Ruby 2.6 is end of life and fails to build on current macOS (arm64).
 # rbenv install prints a note to run `rbenv global`; the next line does that.
 ruby_version=4.0.9
