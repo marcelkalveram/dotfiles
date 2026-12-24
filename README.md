@@ -25,7 +25,9 @@ chmod +x ./install.sh && ./install.sh
 - Rectangle
 - Alfred
 - 1Password
-- Warp or Ghostty
+- Claude: `brew install --cask claude`
+- Notion: `brew install --cask notion`
+- Ghostty (or Warp): `brew install --cask ghostty`
 - Logitech+ Options
 
 ### Additional steps

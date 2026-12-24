@@ -9,7 +9,7 @@ export ZSH=$HOME/.oh-my-zsh
 # Optionally, if you set this to "random"3, it'll load a random theme each
 # time that oh-my-zsh is loaded.
 POWERLEVEL9K_MODE='Inconsolata Awesome'
-ZSH_THEME="powerlevel9k/powerlevel9k"
+ZSH_THEME="powerlevel10k/powerlevel10k"
 
 POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(dir vcs)
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status history time)
@@ -58,9 +58,12 @@ ZSH_CUSTOM=$DOTFILES
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(autoenv node npm z extract copydir colored-man-pages adb alias-finder autojump yarn zsh-autosuggestions)
+plugins=(node npm z extract copypath colored-man-pages alias-finder autojump yarn zsh-autosuggestions)
 # plugins=(alias-finder brew common-aliases copyfile  encode64 jsontools npx osx urltools vi-mode vscode web-search)
 
+
+# Suggest existing aliases automatically when a command is run
+zstyle ':omz:plugins:alias-finder' autoload yes
 
 # Activate Oh-My-Zsh
 source $ZSH/oh-my-zsh.sh
